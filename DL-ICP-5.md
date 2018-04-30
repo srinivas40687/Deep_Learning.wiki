@@ -24,7 +24,11 @@ Change the parameters like optimizer (e.g., GradientDescentOptimizer, RMSPropOpt
 
 ![](https://github.com/srinivas40687/Deep_Learning/blob/master/DL-ICP5/Documentation/Adding_Encoder2.jpeg)
 
+Initial Output
+
 ![](https://github.com/srinivas40687/Deep_Learning/blob/master/DL-ICP5/Documentation/Initial%20Output.jpeg)
+
+Final Result after adding one hidden layer
 
 ![](https://github.com/srinivas40687/Deep_Learning/blob/master/DL-ICP5/Documentation/Final%20ouput%20after%20adding%20extra%20layer.jpeg)
 
